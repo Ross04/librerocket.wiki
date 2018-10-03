@@ -1,0 +1,15 @@
+Welcome to the librerocket instruction manual.  This software is currently unlicensed.
+
+Unfortunately, we can only support millimeters at this time.
+
+In order to calculate the center of pressure of a rocket, you will need some measurements.  
+These include the length of the nose cone, the diameter of the base of the nose cone, and the length of the rocket from the tip of the nose cone to the leading edge of the fin root chord.
+If there is a transition before the fins, (the only type of transition supported is the conical transition) you will need a few more measurements.
+They include the length from the tip of the nose cone to the front of the transition, the diameter of the front of the transition, the length of the transition, and the diameter of the rear of the transition.
+Required numbers related to the fins include the fine root chord, the fin tip chord, the fin height (semi-span), the distance from the center of the root chord to the center of the tip chord, and the distance
+between the fin root leading edge and fin tip leading edge parallel to the body.
+Other required numbers include the radius of the rocket body at the aft end and the number of fins.  
+A trapezoidal fin is the only supported fin shape.
+Nose cone profiles other than ogive or cone are not supported.
+
+For developer data, see accompanying developer file.
